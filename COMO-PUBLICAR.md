@@ -16,7 +16,7 @@ Ejecuta el script de empaquetado de Windows (el que ya usas):
 .\COMPILAR_Y_PREPARAR_WINDOWS.ps1
 ```
 
-Eso deja el instalador `ScarecrowWatcher-Setup.exe` listo.
+Eso deja el instalador `ScarecrowWatcher.Setup.exe` listo.
 
 ## 3. Firma el manifiesto (con tu llave privada)
 
@@ -24,9 +24,9 @@ Desde la raíz del repositorio privado de WATCHER:
 
 ```powershell
 dotnet run --project tools/Watcher.UpdateSigner -- `
-  --setup "RUTA\ScarecrowWatcher-Setup.exe" `
+  --setup "RUTA\ScarecrowWatcher.Setup.exe" `
   --version 1.5.0 `
-  --url "https://github.com/dreamhell-dotcom/scarecrow-watcher-releases/releases/download/v1.5.0/ScarecrowWatcher-Setup.exe" `
+  --url "https://github.com/dreamhell-dotcom/scarecrow-watcher-releases/releases/download/v1.5.0/ScarecrowWatcher.Setup.exe" `
   --private-key "RUTA\clave-privada.pem" `
   --notes "Qué trae esta versión"
 ```
@@ -35,10 +35,10 @@ Eso genera un **`latest.json`** firmado. (La `--url` debe apuntar al archivo que
 
 ## 4. Publica en este repositorio (el público)
 
-1. Crea un **Release** nuevo con la etiqueta `v1.5.0` y adjunta el `ScarecrowWatcher-Setup.exe`.
+1. Crea un **Release** nuevo con la etiqueta `v1.5.0` y adjunta el `ScarecrowWatcher.Setup.exe`.
    - Rápido con GitHub CLI:
      ```powershell
-     gh release create v1.5.0 "RUTA\ScarecrowWatcher-Setup.exe" `
+     gh release create v1.5.0 "RUTA\ScarecrowWatcher.Setup.exe" `
        --repo dreamhell-dotcom/scarecrow-watcher-releases `
        --title "WATCHER 1.5.0" --notes "Qué trae esta versión"
      ```
