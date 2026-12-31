@@ -1,7 +1,7 @@
 {
-  "version": "1.5.1",
-  "url": "https://github.com/dreamhell-dotcom/scarecrow-watcher-releases/releases/download/v1.5.1/ScarecrowWatcher.Setup.exe",
-  "sha256": "1d19217949fce3f97c4dbd90dfcebccd0cbadf06c6b3000be95633a1e9c69aee",
-  "notes": "Canal operativo; boton Buscar actualizaciones en la app.",
-  "signature": "d78o466fVBNFok2zHeY5TxyKJ1Krt9Z1WQMxyDxblJMiywpdXPB2JhCKW5dQnGJCqx/afE\u002BRjpxMPdA2Cp9WGkVj011CqjZFtQSRmm9KURiJQ9NOSUTEE7Fur5AsV/nfMlkHnYLb87vcAfbxRxf\u002ByQ625SKR5GE4KPAnEustVwgbbNy\u002Bm2kALLcJ\u002ByPo3cY2vzxjsJDFIAkOQnEsRYjzJltLpi9JF/NQw92hgmwtVYLlYZi7gPySQCf6jEg\u002BxjHLUzs8htjD4i9TsPxSbjWi1gydmpj64oC3jIkyT42pHIFjz3rX\u002BUTAdgJOENlJlj6nuW3QowgdgRyFHKFN7K59jJKI/VoVkO0KqXD65GJ8n9T2od9jbLyo/AvIuk6b0Xx8PGWOW\u002B6zjiz\u002BIpPOV47r0zGt9LVeI8vo1YzzG\u002BvIOhWgsN/2zM1TinvTcB6uVGR23HezB9XNKS2sKtVFcY0AnOtqyT8nxp7dsc2AsBjvFFiK8vH0Y0UQdhqdlA29l26o"
+  "version": "1.6.0",
+  "url": "https://github.com/draegis-sec/scarecrow-watcher-releases/releases/download/v1.6.0/DraegisWatcherSetup-1.6.0.exe",
+  "sha256": "42dbe8eca926f62d94b91bd368fbfb61c97f2e271390c48c16e1e0242a35dc65",
+  "notes": "Motor Rust integrado (2a capa de deteccion) y endurecimiento de confianza.",
+  "signature": "sGB5F7ULWcSZ1q2UOLhzp2AujoEaFQQp4N4NUjjDJGYaCZdGkbVoyReV/XMBm5nUJJdOA0pRc\u002Byk4rb\u002B33xCuNnbqB2WPZzihjGsMMjhRQLIHhebwTD92qd3wDfrOp2UUFUf0Szaf9y6uicqNV2Rr0Ek2xrBVhcPUfJb\u002Bc9OOVHkpV/0cDjvYB6v44\u002BG/d8SiwrRJz2s1KnFy4bobs/gUCEPNvyPers3t/JfVcKz4uoOWi9AcKBgE1xpmdUjowmjqFnhwRmUQAIIiZI1realz\u002BOAaEO9YP5DIA6\u002BM3rNxdaRECe8yq\u002B0gCG87rj7WyVYqulYfFiasE1XNZdOtf6Z8M1rsC6Gl2QoeV/6T7GfxdDskXg53BIkZTzdJq5yraSbrWe9llz\u002BDghUutrBGquJ\u002BaphxMKuCl84ugE\u002B5iV0LdeovPECKKg/\u002BiRe/m9zMqkxYfJjBVQaHbEKTvTcQsFqxwuveRzFT1A/dsP3cTGkR3om0l8KlSglvLQ1ujNGffWO"
 }
