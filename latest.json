@@ -1,7 +1,7 @@
 {
-  "version": "1.6.1",
-  "url": "https://github.com/draegis-sec/scarecrow-watcher-releases/releases/download/v1.6.1/DraegisWatcherSetup-1.6.1.exe",
-  "sha256": "ed1ee24408bed5ec87662f6cc2a451af524b49f0e3e227b76dd68e29c6c0e67c",
-  "notes": "Arranque como administrador (una sola vez): las correcciones se aplican sin pedir permiso de Windows en cada paso.",
-  "signature": "LJtuUvwBrW2llNSPzVt7z\u002B2dtzN4tAXR1Q3Hva1i0oP\u002BNX4MntwZwN3MghlNWTxGLlcX1vUUWu6Km9qDaMfWwRPiuj9S115TR24Nt7pHv3pHsN4/FOXxpKhro92klZCLLh3dKwERjwAEdw6tmyQAxMHSLW76shn3EHViVy2AkzUaPGktDUG\u002Bauf9UDailtHb5YEpRsqEc1Zy/XL8ENDaaBqvPb5MjWr39CZiwBAve5Bm/zRCgstNdq5Y0H1yp1dG\u002B6zXjSfsmV76tTp0a13MEFjFFX1CLPGxpZPFA/uieFVN4zTAEP3jXGzOlp63fY49MI9kH0wyq7IRRmRW/CWU3gvl0QzHxxmAEdKxPVup70r8wY4I7pW7w3bFf23pfvKP3LAFbh8pcpwQCcl4U2Dyrg9QiYGhgb8eMakdRL3XrLH72XyKuytuUKONYLUP1iZU4kwHO9x82lv8rwNFfhEVUojNxjJZBiBJuRpkTq10fZ9cic4hdTy/XA4Z2oaEd0it"
+  "version": "1.6.2",
+  "url": "https://github.com/draegis-sec/scarecrow-watcher-releases/releases/download/v1.6.2/DraegisWatcherSetup-1.6.2.exe",
+  "sha256": "20acd9fd36286f20ff492390686bb49eb955b1bbfb8aa209e6c0bf5cc36a5c35",
+  "notes": "Menos falsos avisos: los servicios propios de Windows (Windows Update, BITS, Defender...) ya no se marcan como cambios nuevos ni van a revision.",
+  "signature": "lGeBO8Z/ERs7j3VoZVs7HVEdZ07fU1bTpmk106fieJ0mzY5baDzeoFUcXTgB/GrGK39tWiwXQp/UXUWpBg7NhrJm9uY34EjTYmQuDZHxM/Qknjlw0vGF3zwF8PdZfFlinYf7IvkfMkC2Wc9SkkTlTdz2\u002B\u002BWPNObAN0V/eb7Tw23ZA6RU/V6ubR2PQZ/Q5i3EnT1BBfIXruclKzYZdZUkKOswNceSbDSmKq7kMdObbExA1iR3OXLuM3Qjj20n1yVBHS64xqJS0hKqulSbF1etzocghkMUTTo62NIacwlBDE8teYwUq2demJi0x2sSDRWYgNDhFIDrEhj5h59em4YtlU\u002BGj1fuiSQmy\u002BjUgI0t6PWtNHw8bn5ZErMZTAdPEJbJW5O01d4ViRI\u002Bfxdiugh47tosJq5XYU9NFl/LMzoBWeEGI5puo5U9w2iVpFcGGKSUKqJntpbdgsuiJeoUMOeuBZbOIdOnKUbGGGPJbrhgv\u002B//MEXH7PLuBTMiVR\u002BUJyXU"
 }
